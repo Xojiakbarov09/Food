@@ -1,0 +1,581 @@
+
+@font-face {
+  font-display: swap;
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/roboto-v50-latin-regular.woff2') format('woff2'); 
+}
+
+
+@font-face {
+  font-display: swap;
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/roboto-v50-latin-500.woff2') format('woff2'); 
+}
+
+
+@font-face {
+  font-display: swap;
+  font-family: 'Philosopher';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/philosopher-v21-latin-regular.woff2') format('woff2'); 
+}
+
+@font-face {
+  font-display: swap; 
+  font-family: 'Philosopher';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/philosopher-v21-latin-700.woff2') format('woff2');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: 'Roboto' sans-serif;
+}
+
+.h1 .h2 .h3 .h4 .h5 .h6 {
+    font-family: 'philosopher' sans-serif;
+}
+
+.container {
+    width: 1140px;
+    margin: 0 auto;
+}
+
+:root{
+    --clr-white:#fff;
+    --clr-orange:#DC780B;
+    --clr-black: #000;
+}
+.header {
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-left-part {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.header-navbar {
+    display: flex;
+    gap: 30px;
+}
+
+.header-navbar > a {
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color:var(--clr-black);
+    transition: all 0.5s;
+}
+
+.header-navbar > a:hover {
+    color: var(--clr-orange);
+    transform: scale(1.1);
+}
+
+.btn {
+    padding: 16px;
+    width: 155px;
+    border-radius: 7px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    background-color: var(--clr-orange);
+    color: var(--clr-white);
+    border: 1px solid #DC780B;
+    transition: all 0.5s;
+}
+
+.btn:hover {
+    width: 170px;
+    background-color: transparent;
+    color: var(--clr-orange);
+}  
+
+.btn:active {
+    width: 180px;
+    background-color: #9d1b2f;
+    color: var(--clr-white);
+    border: 1px solid #9d1b2f;
+}  
+
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: top 30px;
+    margin-bottom: 120px;
+}
+
+.hero-left-part > h1 {
+    font-family: Philosopher;
+    font-weight: 700;
+    font-size: 48.83px;
+    line-height: 57.6px;
+    letter-spacing: 0%;
+    width: 555px;
+    color: var(--clr-black);
+    margin-bottom: 20px;
+}
+
+.hero-left-part > p {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: var(--clr-black);
+    width: 555px;
+    margin-bottom: 35px;
+}
+
+.hero-btn {
+    display: flex;
+    gap: 25px;
+}
+
+.hero-btn1 {
+    padding: 22px;
+    width: 158px;
+    border-radius: 7px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    background-color: var(--clr-orange);
+    color: var(--clr-white);
+    border: 1px solid #DC780B;
+    transition: all 0.5s;
+}
+
+.hero-btn1:hover {
+    width: 170px;
+    background-color: transparent;
+    color: var(--clr-orange);
+}  
+
+.hero-btn1:active {
+    width: 180px;
+    background-color: #9d1b2f;
+    color: var(--clr-white);
+    border: 1px solid #9d1b2f;
+}
+
+.hero-btn2 {
+    padding: 22px;
+    width: 158px;
+    border-radius: 7px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: var(--clr-orange);
+    background-color: transparent;
+    border: 1px solid #DC780B;
+    transition: all 0.5s;
+}
+
+.hero-btn2:hover {
+    width: 170px;
+    background-color: var(--clr-orange);
+    color: var(--clr-white);
+}  
+
+.hero-btn2:active {
+    width: 180px;
+    background-color: #9d1b2f;
+    color: var(--clr-white);
+    border: 1px solid #9d1b2f;
+}
+
+.features-section {
+    text-align: center;
+}
+
+
+.features-list {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.strong-features {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 20%;
+    text-transform: uppercase;
+    color: var(--clr-orange);
+    margin-bottom: 25px;
+}
+
+.features-text {
+    font-family: Philosopher;
+    font-weight: 700;
+    font-size: 31.25px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: var(--clr-black);
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.features-item>h3 {
+    font-family: Philosopher;
+    font-weight: 700;
+    font-size: 25px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: var(--clr-black);
+    margin-top: 35px;
+    margin-bottom: 20px;
+}
+
+.features-item>p {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: var(--clr-black);
+}
+
+.stalls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 90px;
+}
+
+.stalls-right-part>strong {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 20%;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: var(--clr-orange);
+    width: 98px;
+    margin-bottom: 50px;
+}
+
+.stalls-right-part>h2 {
+    font-family: Philosopher;
+    font-weight: 700;
+    font-size: 31.25px;
+    line-height: 40.63px;
+    letter-spacing: 0%;
+    width: 487px;
+    color: var(--clr-black);
+    margin-bottom: 25px;
+    margin-top: 20px;
+}
+
+.stalls-right-part>p {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: var(--clr-black);
+    width: 487px;
+    margin-bottom: 15px;
+}
+
+.food-section {
+    margin-top: 100px;
+    text-align: center;
+}
+
+.strong-food {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 20%;
+    color: var(--clr-orange);
+    margin-bottom: 25px;
+}
+
+.food-text {
+    font-family: Philosopher;
+    font-weight: 700;
+    font-size: 31.25px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: var(--clr-black);
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+
+.food-item {
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.name{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 120px;
+    margin-top: 25px;
+    margin-bottom: 15px;font-family: Philosopher;
+    font-weight: 700;
+    font-size: 25px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: var(--clr-black);
+}
+
+.food-p {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: var(--clr-black);
+    margin-bottom: 30px;
+}
+
+.btn3 {
+    width: 36px;
+    padding:6px 0;
+    border-radius: 3px;
+    border: 1px solid #DC780B;
+    background-color: var(--clr-orange);
+    color: var(--clr-white);
+}
+
+.buy {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 230px;
+    margin-bottom: 30px;
+}
+
+.food-list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.button {
+    margin-bottom: 150px;
+}
+
+.product-section {
+    background-color:#FBF1E7;
+    margin-bottom: 150px;
+}
+
+.product {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.phone-img {
+    border-radius: 40px;
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.product-right-part> strong{
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 20%;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: var(--clr-orange);
+    width: 98px;
+    margin-bottom: 50px;
+}
+
+.product-right-part>h2 {
+    font-family: Philosopher;
+    font-weight: 700;
+    font-size: 31.25px;
+    line-height: 40.63px;
+    letter-spacing: 0%;
+    width: 555px;
+    color: var(--clr-black);
+    margin-bottom: 25px;
+    margin-top: 10px;
+}
+
+.product-right-part>p {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: var(--clr-black);
+    width: 555px;
+    margin-bottom: 35px;
+}
+
+.making-section {
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+.making>strong {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 20%;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: var(--clr-orange);
+    margin-bottom: 10px;
+}
+
+.making > h2 {
+    font-family: Philosopher;
+    font-weight: 700;
+    font-size: 31.25px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: var(--clr-black);
+    margin-bottom: 20px;
+}
+
+.making>p{
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    margin-bottom: 100px;
+}
+
+.making>h6 {
+    margin-top: 40px;
+    margin-bottom: 15px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0%;
+}
+
+.making>h3 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    margin-top: 25px;
+}
+
+.making>span {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+}
+
+.contact-section {
+    background-color: #FBF1E7;
+    text-align: center;
+    padding: 80px 80px;
+}
+
+.contact > strong{
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 20%;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: var(--clr-orange);
+    margin-bottom: 15px;
+}
+
+.contact>h2 {
+    font-family: Philosopher;
+    font-weight: 700;
+    font-size: 31.25px;
+    line-height: 40.6px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: var(--clr-black);
+    margin-bottom: 40px;
+}
+
+.input-message {
+    padding: 19px 19px;
+    width: 550px;
+    border: none;
+    border-radius: 10px;
+    transition: all 0.3s;
+}
+
+.input-message:hover{
+    box-shadow: 0 7px 5px 2px;
+    color: var(--clr-orange);
+}
+
+.footer-end {
+    background-color: #252525;
+    color: var(--clr-white)
+}
+
+.site-end {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 60px;
+}
+
+.end-item > li {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-bottom: 10px;
+}
